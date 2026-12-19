@@ -1,4 +1,4 @@
-# wEB sCRAPER
+# Web Scraper
 
 A Python web scraper that collects book titles and prices from books.toscrape.com and saves them to a CSV file.
 
